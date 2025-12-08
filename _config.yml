@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # Currently available options are "default", "air"
-title                    : "Pranav Agrawal / Personal Website"
+title                    : "Pranav Agrawal"
 title_separator          : "-"
 name                     : &name "Pranav Agrawal"
 description              : &description "Pranav Agrawal's portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
@@ -26,8 +26,8 @@ author:
   avatar           : "profile.png"
   name             : "Pranav Agrawal"
   pronouns         : he/him
-  bio              : "Fourth year Physics Undergraduate at the Indian Institute of Technology Kanpur. Interested in the intersection of Scientific ML and and High-Performance Computing."
-  location         : "Vancouver, British Columbia, Canada"
+  bio              : "Final-year Undergrad at IIT Kanpur. \n Citizen of India. \n \\ Permanent Resident of Canada. "
+  location         : "Vancouver, BC, Canada"
   employer         : 
   uri              : # URL
   email            : "apranav22@iitk.ac.in"
@@ -94,7 +94,7 @@ publication_category:
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
 breadcrumbs              : false # true, false (default)
-words_per_minute         : 160
+words_per_minute         : 120
 future                   : true
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
 talkmap_link             : false      #change to true to add link to talkmap on talks page
