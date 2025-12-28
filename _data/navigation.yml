@@ -26,7 +26,7 @@ main:
   #   url: /year-archive/
     
   - title: "CV"
-    url: /files/cv.pdf
+    url: /files/CV.pdf
 
   - title: "Courses"
     url: /courses/
