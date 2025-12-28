@@ -23,7 +23,7 @@ repository               : "apranav22/apranav22.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author: 
   # Biographic information
-  avatar           : "images/profile.png"
+  avatar           : "/images/profile.png"
   name             : "Pranav Agrawal"
   pronouns         : he/him
   bio              : "Final-year Undergrad at IIT Kanpur. \n Citizen of India. \n Permanent Resident of Canada. "
