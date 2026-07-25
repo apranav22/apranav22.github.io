@@ -24,5 +24,5 @@ My research interests lie in modelling complex systems efficiently and being abl
 Outside of work, I develop tiny video games on Unity and dabble in 3D modelling-based art on Blender. You can also find me playing badminton and travelling in my free time! 
 
 ## Education
-
-- B.S. in Physics, Indian Institute of Technology Kanpur (Expected 2026)
+- (*Incoming*) M.S. in Computer Science, Courant Institute, New York University (Expected 2028)
+- B.S. in Physics, Indian Institute of Technology Kanpur (2022-2026)
